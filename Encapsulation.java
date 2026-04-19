@@ -15,6 +15,8 @@ public class Encapsulation {
   book b2 =new book ("Lord of de " ,"peter","kodlama vakti",500);
   b2.setName("lord of the rings");
   System.out.println(b2.getName());
+
+  System.out.println("encapsulation tetbiq etdik");
   
     
     }
